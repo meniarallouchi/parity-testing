@@ -1,0 +1,14 @@
+#python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+#generated output files
+*.txt
+*.xlsx
+*.xls
+
+#editor/os
+.vscode/
+.DS_Store
