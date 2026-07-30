@@ -30,7 +30,7 @@ pip install -r requirements.txt
 ### Usage
 1. Clone the repo
 ```
-git clone <repo-url>
+git clone https://github.com/meniarallouchi/parity-testing
 ```
 2. Run the comparison
 ```
@@ -39,7 +39,7 @@ python compare_results.py --old-url <OLD_SITE_LOGIN_URL> --old-username <USERNAM
 A Microsoft Edge window opens and runs through both sites automatically. When it finishes, the results print to the terminal and are also saved as a `.txt` file in your Downloads folder.
 
 ## Which sites this works on
-This project is built specifically for two particular internal company sites and relies on their exact HTML structure (specific CSS classes, ids, and menu behavior). It is not a general-purpose tool for comparing arbitrary websites - pointing it at a different site would require re-inspecting that site's HTML and updating the selectors in `s7_scan.py` / `four_you_scan.py` accordingly.
+This project is built specifically for two particular internal company sites and relies on their exact HTML structure (specific CSS classes, ids, and menu behavior). It is not a general-purpose tool for comparing arbitrary websites - pointing it at a different site would require re-inspecting that site's HTML and updating the selectors in `old_site_scan.py` / `new_site_scan.py` accordingly.
 
 ## Project Structure
 | Folder/File | What it does |
